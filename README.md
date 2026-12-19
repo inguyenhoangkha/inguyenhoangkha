@@ -5,8 +5,8 @@ Building clean, scalable, and thoughtful software.
 
 <p align="left">
   <a href="https://nguyenhoangkha.io.vn">Portfolio</a> ·
-  <a href="https://facebook.com/nguyenhoangkha03">Facebook</a> ·
-  <a href="https://www.instagram.com/hoangkha.03/">Instagram</a> ·
+  <a href="https://facebook.com/inguyenhoangkha">Facebook</a> ·
+  <a href="https://www.instagram.com/iinguyenhoangkha/">Instagram</a> ·
   <a href="mailto:nhoangkha03@gmail.com">Email</a>
 </p>
 
@@ -53,8 +53,8 @@ I enjoy building reliable products across the stack, with a strong interest in:
 ### Connect
 
 [Portfolio](https://nguyenhoangkha.io.vn) ·
-[Facebook](https://facebook.com/nguyenhoangkha03) ·
-[Instagram](https://www.instagram.com/hoangkha.03/) ·
+[Facebook](https://facebook.com/inguyenhoangkha) ·
+[Instagram](https://www.instagram.com/iinguyenhoangkha/) ·
 [Zalo](https://zalo.me/0365907475) ·
 [Email](mailto:nhoangkha03@gmail.com)
 
